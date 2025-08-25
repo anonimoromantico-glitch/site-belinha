@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Um Cantinho Romântico</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background: linear-gradient(135deg, #ffd6e8, #ffe6f2);
+      color: #5a2d41;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 30px;
+      background-color: rgba(255, 182, 193, 0.7);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin: 0;
+    }
+
+    main {
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: auto;
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    main img {
+      max-width: 100%;
+      border-radius: 15px;
+      margin: 20px 0;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 15px;
+      background-color: rgba(255, 182, 193, 0.7);
+      font-style: italic;
+    }
+
+    /* Corações flutuando */
+    .heart {
+      position: fixed;
+      width: 20px;
+      height: 20px;
+      background: pink;
+      transform: rotate(45deg);
+      animation: float 6s infinite ease-in;
+      opacity: 0.7;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: '';
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: pink;
+    }
+
+    .heart::before {
+      top: -10px;
+      left: 0;
+    }
+
+    .heart::after {
+      left: -10px;
+      top: 0;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(100vh) rotate(45deg);
+        opacity: 0;
+      }
+      30% { opacity: 0.8; }
+      100% {
+        transform: translateY(-10vh) rotate(45deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Um Cantinho Especial 💕</h1>
+  </header>
+
+  <main>
+    <h2>Um espaço cheio de amor e carinho</h2>
+    <p>
+      Este é um cantinho especial para espalhar ternura, afeto e romantismo. 💖
+    </p>
+    <img src="imagem.jpg" alt="Imagem Romântica">
+    <p>
+      Porque todo dia pode ser mais bonito quando o amor está presente.
+    </p>
+  </main>
+
+  <footer>
+    <p>De alguém que te admira em silêncio 💌</p>
+  </footer>
+
+  <!-- Música de fundo -->
+  <audio autoplay loop hidden>
+    <source src="Easy.mp3" type="audio/mpeg">
+    Seu navegador não suporta áudio.
+  </audio>
+
+  <!-- corações -->
+  <script>
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (3 + Math.random() * 5) + 's';
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 8000);
+    }
+    setInterval(createHeart, 500);
+  </script>
+
+<!-- Bloco de mensagem adicionada automaticamente -->
+<section id="mensagem-belinha" style="max-width: 800px; margin: 3rem auto; padding: 2rem; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); backdrop-filter: blur(6px); background: rgba(255,255,255,0.75); line-height: 1.7; font-size: 1.05rem;">
+  <h2 style="margin-top: 0; text-align: center;">Belinha,</h2>
+  <p>Vou ser sincero… Você é diferente de todas as mulheres que já conheci. Tem algo em você que me chama atenção de um jeito especial. Não é só pela beleza (que, aliás, é impossível não notar), mas pelo seu jeito, pela vibe, pela forma como você é única.</p>
+  <p>Eu nem te conheço tão bem ainda, mas a vontade de me aproximar vem justamente por isso. Porque dá pra ver de longe que você é especial, que tem algo aí dentro que vale muito a pena conhecer de verdade.</p>
+  <p>Quero poder te fazer sorrir, te fazer bem, te mostrar que tem alguém aqui que realmente se importa, que quer te ver feliz do jeito que você merece. E mais do que isso… quero ser aquele ombro quando você precisar, alguém com quem você possa contar de verdade, sem peso, sem pressão. Enfim… Só queria te dizer isso. Porque quando a pessoa é especial, não dá pra deixar passar batido.</p>
+</section>
+
+</body>
+</html>
